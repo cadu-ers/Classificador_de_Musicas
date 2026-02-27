@@ -54,7 +54,3 @@ Este projeto garante:
 - Melck Silva de Oliveira Nascimento
 
 
-> Para qualquer dúvida ou atualização, entrar em contato com:
-
-murilomoretto21@gmail.com
-
